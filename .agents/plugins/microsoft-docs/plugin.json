@@ -1,0 +1,11 @@
+{
+  "name": "microsoft-docs",
+  "displayName": "Microsoft Docs & ASP.NET Core",
+  "version": "1.0.0",
+  "description": "Configures the Microsoft Learn MCP server at project scope and provides an ASP.NET Core skill for apps/api.",
+  "suggestedPrompts": [
+    "Consulta en Microsoft Learn cómo configurar OpenAPI y Swagger en ASP.NET Core .NET 10 para apps/api",
+    "Añade un nuevo controller o endpoint en apps/api siguiendo la documentación oficial de ASP.NET Core 10",
+    "Configura HttpClient con Microsoft.Extensions.Http.Resilience y Refit en apps/api según Microsoft Learn"
+  ]
+}
